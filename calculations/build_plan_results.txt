@@ -1,0 +1,48 @@
+Le_dash=0.05mH C=6.8uF  min|Z| above 2k=2.17 Ohm @ 11828 Hz ; DC/LF |Z|@200Hz=3.74 ; tweeter -3dB ~6071 Hz ; att @1.3k=-6.2 dB
+Le_dash=0.05mH C=8.2uF  min|Z| above 2k=2.10 Ohm @ 10553 Hz ; DC/LF |Z|@200Hz=3.72 ; tweeter -3dB ~5398 Hz ; att @1.3k=-5.0 dB
+Le_dash=0.05mH C=10.0uF  min|Z| above 2k=2.03 Ohm @ 9351 Hz ; DC/LF |Z|@200Hz=3.70 ; tweeter -3dB ~4718 Hz ; att @1.3k=-3.9 dB
+Le_dash=0.10mH C=6.8uF  min|Z| above 2k=2.76 Ohm @ 12851 Hz ; DC/LF |Z|@200Hz=3.71 ; tweeter -3dB ~6071 Hz ; att @1.3k=-6.2 dB
+Le_dash=0.10mH C=8.2uF  min|Z| above 2k=2.70 Ohm @ 11706 Hz ; DC/LF |Z|@200Hz=3.69 ; tweeter -3dB ~5398 Hz ; att @1.3k=-5.0 dB
+Le_dash=0.10mH C=10.0uF  min|Z| above 2k=2.64 Ohm @ 10553 Hz ; DC/LF |Z|@200Hz=3.67 ; tweeter -3dB ~4718 Hz ; att @1.3k=-3.9 dB
+Le_dash=0.20mH C=6.8uF  min|Z| above 2k=3.12 Ohm @ 13120 Hz ; DC/LF |Z|@200Hz=3.64 ; tweeter -3dB ~6071 Hz ; att @1.3k=-6.2 dB
+Le_dash=0.20mH C=8.2uF  min|Z| above 2k=3.10 Ohm @ 12160 Hz ; DC/LF |Z|@200Hz=3.62 ; tweeter -3dB ~5398 Hz ; att @1.3k=-5.0 dB
+Le_dash=0.20mH C=10.0uF  min|Z| above 2k=3.07 Ohm @ 11270 Hz ; DC/LF |Z|@200Hz=3.60 ; tweeter -3dB ~4718 Hz ; att @1.3k=-3.9 dB
+V limit dash channel 9.95
+C=6.8uF f=5000: P_tweeter sine=13.1 W
+C=6.8uF f=10000: P_tweeter sine=29.4 W
+C=8.2uF f=5000: P_tweeter sine=16.7 W
+C=8.2uF f=10000: P_tweeter sine=30.0 W
+C=10.0uF f=5000: P_tweeter sine=20.5 W
+C=10.0uF f=10000: P_tweeter sine=29.8 W
+headroom 4ohm:  4.7049067582064925 dB vs TDA 1% ; vs 28W 10%: 3.6575532530063635
+sub I/J 2x125W Steg 2x2ohm; LR sub 2x4 ohm -> 2x75W
+L=2.2 A=10: R=3.92 mOhm
+L=0.6 A=10: R=1.07 mOhm
+L=2.2 A=6: R=6.53 mOhm
+I=10A drop=0.05 V, loss=0.5 W
+I=40A drop=0.20 V, loss=8.0 W
+I=50A drop=0.25 V, loss=12.5 W
+P out max (limited) 545 W; I_peak 48.660714285714285 A; avg loud (1/8): 6.582589285714286 A
+Tweeter L (mirror triangle): 0.70 m -> Delay 4.96 ms
+Door woofer L: 0.80 m -> Delay 4.66 ms
+Dash L: 0.85 m -> Delay 4.52 ms
+Centre: 0.95 m -> Delay 4.23 ms
+Dash R: 1.30 m -> Delay 3.21 ms
+Tweeter R: 1.30 m -> Delay 3.21 ms
+Door woofer R: 1.40 m -> Delay 2.92 ms
+Rear door L: 1.10 m -> Delay 3.79 ms
+Rear door R: 1.50 m -> Delay 2.62 ms
+Subwoofer (boot, right): 2.40 m -> Delay 0.00 ms
+--- with series resistor
+Rs=1.0 C=6.8uF Le=0.05mH: min|Z|=2.45  level@12k=-1.1 dB  HP(-3dB rel. 15k)~6923 Hz; P_tw sine 10k=16.7 W
+Rs=1.0 C=6.8uF Le=0.1mH: min|Z|=2.76  level@12k=-1.1 dB  HP(-3dB rel. 15k)~6923 Hz; P_tw sine 10k=16.7 W
+Rs=1.0 C=8.2uF Le=0.05mH: min|Z|=2.34  level@12k=-1.1 dB  HP(-3dB rel. 15k)~6092 Hz; P_tw sine 10k=17.2 W
+Rs=1.0 C=8.2uF Le=0.1mH: min|Z|=2.72  level@12k=-1.1 dB  HP(-3dB rel. 15k)~6092 Hz; P_tw sine 10k=17.2 W
+Rs=1.5 C=6.8uF Le=0.05mH: min|Z|=2.49  level@12k=-2.0 dB  HP(-3dB rel. 15k)~6642 Hz; P_tw sine 10k=13.5 W
+Rs=1.5 C=6.8uF Le=0.1mH: min|Z|=2.75  level@12k=-2.0 dB  HP(-3dB rel. 15k)~6642 Hz; P_tw sine 10k=13.5 W
+Rs=1.5 C=8.2uF Le=0.05mH: min|Z|=2.37  level@12k=-2.0 dB  HP(-3dB rel. 15k)~5825 Hz; P_tw sine 10k=13.9 W
+Rs=1.5 C=8.2uF Le=0.1mH: min|Z|=2.70  level@12k=-2.0 dB  HP(-3dB rel. 15k)~5825 Hz; P_tw sine 10k=13.9 W
+Rs=2.2 C=6.8uF Le=0.05mH: min|Z|=2.47  level@12k=-3.2 dB  HP(-3dB rel. 15k)~6263 Hz; P_tw sine 10k=10.4 W
+Rs=2.2 C=6.8uF Le=0.1mH: min|Z|=2.73  level@12k=-3.2 dB  HP(-3dB rel. 15k)~6263 Hz; P_tw sine 10k=10.4 W
+Rs=2.2 C=8.2uF Le=0.05mH: min|Z|=2.38  level@12k=-3.2 dB  HP(-3dB rel. 15k)~5454 Hz; P_tw sine 10k=10.6 W
+Rs=2.2 C=8.2uF Le=0.1mH: min|Z|=2.69  level@12k=-3.2 dB  HP(-3dB rel. 15k)~5454 Hz; P_tw sine 10k=10.6 W
