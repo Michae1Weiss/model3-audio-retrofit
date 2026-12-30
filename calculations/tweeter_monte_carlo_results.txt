@@ -1,0 +1,24 @@
+8.2uF+1.5R: min|Z| median 2.52, 1% 1.92, worst 1.70; dash alone 1% 2.33; P(<2.0)=0.026
+   sine at 10%THD level, worst freq: tweeter median 15.4 W, 99% 16.6 W
+   pink, 12 dB crest: tweeter median 0.52 W, 99% 0.57 W
+   pink, 6 dB crest, heavy clipping: tweeter median 2.06 W, 99% 2.27 W
+   music-like (-6 dB/oct above 2k), 12 dB crest: tweeter median 0.11 W, 99% 0.13 W
+   music-like (-6 dB/oct above 2k), 6 dB crest, heavy clipping: tweeter median 0.44 W, 99% 0.51 W
+8.2uF+2.7R: min|Z| median 2.52, 1% 2.00, worst 1.81; dash alone 1% 2.33; P(<2.0)=0.009
+   sine at 10%THD level, worst freq: tweeter median 10.0 W, 99% 10.6 W
+   pink, 12 dB crest: tweeter median 0.37 W, 99% 0.41 W
+   pink, 6 dB crest, heavy clipping: tweeter median 1.48 W, 99% 1.63 W
+   music-like (-6 dB/oct above 2k), 12 dB crest: tweeter median 0.09 W, 99% 0.11 W
+   music-like (-6 dB/oct above 2k), 6 dB crest, heavy clipping: tweeter median 0.37 W, 99% 0.43 W
+4.7uF+1.5R: min|Z| median 2.65, 1% 2.05, worst 1.81; dash alone 1% 2.33; P(<2.0)=0.005
+   sine at 10%THD level, worst freq: tweeter median 15.3 W, 99% 16.7 W
+   pink, 12 dB crest: tweeter median 0.40 W, 99% 0.44 W
+   pink, 6 dB crest, heavy clipping: tweeter median 1.59 W, 99% 1.77 W
+   music-like (-6 dB/oct above 2k), 12 dB crest: tweeter median 0.06 W, 99% 0.07 W
+   music-like (-6 dB/oct above 2k), 6 dB crest, heavy clipping: tweeter median 0.22 W, 99% 0.27 W
+direct Y-cable: min|Z| median 1.62, 1% 1.39, worst 1.32; dash alone 1% 2.33; P(<2.0)=0.994
+   sine at 10%THD level, worst freq: tweeter median 32.0 W, 99% 37.4 W
+   pink, 12 dB crest: tweeter median 3.07 W, 99% 3.81 W
+   pink, 6 dB crest, heavy clipping: tweeter median 12.23 W, 99% 15.18 W
+   music-like (-6 dB/oct above 2k), 12 dB crest: tweeter median 3.23 W, 99% 4.02 W
+   music-like (-6 dB/oct above 2k), 6 dB crest, heavy clipping: tweeter median 12.86 W, 99% 16.01 W

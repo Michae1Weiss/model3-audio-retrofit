@@ -1,0 +1,18 @@
+== factory at 500 Hz
+zmin 2.62114e+00 psupply 4.47318e+01 pload 3.17329e+01 ipk 4.87897e+00
+== kit_front at 500 Hz
+zmin 1.20195e+00 psupply 1.00210e+02 pload 7.22366e+01 ipk 1.09311e+01
+== self_tweeter at 500 Hz
+zmin 2.44245e+00 psupply 4.58939e+01 pload 3.20460e+01 ipk 5.00624e+00
+== kit_rear at 500 Hz
+zmin 1.31057e+00 psupply 8.94636e+01 pload 6.34658e+01 ipk 9.75794e+00
+== self_shelf at 500 Hz
+zmin 1.95368e+00 psupply 5.90755e+01 pload 4.12564e+01 ipk 6.44623e+00
+== kit_front_capacitors at 500 Hz
+zmin 1.64545e+00 psupply 4.57591e+01 pload 3.18686e+01 ipk 4.99159e+00
+== dsp_input at 500 Hz
+zmin 9.00000e+00 psupply 1.35172e+01 pload 9.78300e+00 ipk 1.47333e+00
+== soft_start, 1 ohm, 10 mF, relay closes at 0.5 s with the amplifier awake
+first 1.53422e+01 second 1.45414e+01 vbefore 1.49900e+01
+== no_soft_start, 10 mF
+first 4.99712e+02

@@ -1,0 +1,16 @@
+* no_soft_start: the same amplifier connected directly
+Vsup s 0 pwl(0 0 1u 15.5)
+Lw s a 2u
+Rw a b 0.02
+Rs b c 1u
+Vrel rel 0 pwl(0 0 0.5 0 0.500001 1)
+S1 b c rel 0 relay
+.model relay SW(Ron=5m Roff=1Meg Vt=0.5 Vh=0)
+Camp c 0 10m ic=0
+.options method=gear
+.control
+tran 1u 0.03 0 1u uic
+let isup = -i(Vsup)
+meas tran first MAX isup from=0 to=0.03
+.endc
+.end

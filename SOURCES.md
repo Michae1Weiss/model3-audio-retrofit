@@ -1,6 +1,6 @@
 # Sources
 
-All 272 external links used in this repository, grouped by site, generated from the documents. Research was done on 2026-12-09; links were not re-checked on 2026-12-30. Whether a page was read directly or only seen as a search extract is stated where it is cited.
+All 291 external links used in this repository, grouped by site, generated from the documents. Research was done on 2026-12-09; links were not re-checked on 2026-12-30. Whether a page was read directly or only seen as a search extract is stated where it is cited.
 
 Copyrighted documents (Tesla service manual and schematics, manufacturer manuals, datasheets) are linked, not included.
 
@@ -37,9 +37,9 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 
 - <https://www.audiotec-fischer.de/en/helix/amplifiers/v-eighteen-dsp>: [03-products.md](research/03-products.md)
 - <https://www.audiotec-fischer.de/en/helix/processors/dsp.3>: [04-electrical.md](research/04-electrical.md)
-- <https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b>: [03-products.md](research/03-products.md)
+- <https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b>: [02-build-plan.md](docs/02-build-plan.md), [03-products.md](research/03-products.md)
 - <https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b-ryzen>: [01-research-report.md](docs/01-research-report.md), [02-build-plan.md](docs/02-build-plan.md), [03-products.md](research/03-products.md), [04-electrical.md](research/04-electrical.md), [08-retrofit-options.md](research/08-retrofit-options.md)
-- <https://www.audiotec-fischer.de/en/match/amplifiers/up-10dsp>: [04-electrical.md](research/04-electrical.md)
+- <https://www.audiotec-fischer.de/en/match/amplifiers/up-10dsp>: [02-build-plan.md](docs/02-build-plan.md), [04-electrical.md](research/04-electrical.md)
 - <https://www.audiotec-fischer.de/en/match/amplifiers/up-10dsp-mk2>: [02-build-plan.md](docs/02-build-plan.md), [03-products.md](research/03-products.md)
 - <https://www.audiotec-fischer.de/en/matchdatabase/adapterIndex>: [03-products.md](research/03-products.md)
 - <https://www.audiotec-fischer.de/en/matchdatabase/soundIndex>: [03-products.md](research/03-products.md)
@@ -48,8 +48,8 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 - <https://www.audiotec-fischer.de/en/tools/dsp-pc-tool/download-6>: [02-build-plan.md](docs/02-build-plan.md), [03-products.md](research/03-products.md)
 - <https://www.audiotec-fischer.de/match/adapter-kabel/pp-tes-1-7b-highland>: [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://www.audiotec-fischer.de/match/adapter-kabel/pp-tes-1-7b-ryzen>: [03-products.md](research/03-products.md)
-- <https://www.audiotec-fischer.de/media/pdf/1c/1e/ef/BA_UP-10DSP_148x210mm_20-07-2021_Web.pdf>: [03-products.md](research/03-products.md)
-- <https://www.audiotec-fischer.de/media/pdf/27/6f/77/UP-10DSP-MK2_Manual_23-03-2026.pdf>: [02-build-plan.md](docs/02-build-plan.md), [03-products.md](research/03-products.md)
+- <https://www.audiotec-fischer.de/media/pdf/1c/1e/ef/BA_UP-10DSP_148x210mm_20-07-2021_Web.pdf>: [02-build-plan.md](docs/02-build-plan.md), [03-products.md](research/03-products.md)
+- <https://www.audiotec-fischer.de/media/pdf/27/6f/77/UP-10DSP-MK2_Manual_23-03-2026.pdf>: [02-build-plan.md](docs/02-build-plan.md), [04-options-compared.md](docs/04-options-compared.md), [03-products.md](research/03-products.md)
 
 ## audison.com
 
@@ -135,7 +135,7 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 
 ## ecufixtool.com
 
-- <https://www.ecufixtool.com/products/tas6424e-tesla-model-3-computer-board-audio-ic-chip>: [05-amplifier-electronics.md](research/05-amplifier-electronics.md)
+- <https://www.ecufixtool.com/products/tas6424e-tesla-model-3-computer-board-audio-ic-chip>: [04-options-compared.md](docs/04-options-compared.md), [05-amplifier-electronics.md](research/05-amplifier-electronics.md)
 
 ## evaca.ca
 
@@ -149,7 +149,7 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 
 - <https://evoffer.gitbook.io/evoffer-installation-guide/audio/model-3-speaker-activation-wire/variant-c.md>: [03-products.md](research/03-products.md)
 - <https://evoffer.gitbook.io/evoffer-installation-guide/model-3/speaker-activation-wire-variant-a-b>: [01-research-report.md](docs/01-research-report.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
-- <https://evoffer.gitbook.io/evoffer-installation-guide/model-3/speaker-activation-wire-variant-c>: [01-research-report.md](docs/01-research-report.md), [02-build-plan.md](docs/02-build-plan.md), [03-tweeter-guide.md](docs/03-tweeter-guide.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
+- <https://evoffer.gitbook.io/evoffer-installation-guide/model-3/speaker-activation-wire-variant-c>: [01-research-report.md](docs/01-research-report.md), [02-build-plan.md](docs/02-build-plan.md), [03-tweeter-guide.md](docs/03-tweeter-guide.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md), [09-car-measurements.md](research/09-car-measurements.md)
 - <https://evoffer.gitbook.io/evoffer-installation-guide/model-3/speaker-activation-wire-variant-c(.md)>: [01-sop7-schematics.md](research/01-sop7-schematics.md)
 - <https://evoffer.gitbook.io/evoffer-installation-guide/model-3/speaker-activation-wire-variant-c.md>: [03-products.md](research/03-products.md)
 
@@ -176,13 +176,17 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 - <https://github.com/Lunars/tesla/blob/HEAD/dumps/2019.M3_LR.AP3/export.csv>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
 - <https://github.com/MaizeShark/mcu2-desktop/blob/HEAD/mcu2-patchkit/profiles/2019.20.4.2-model3/kit.py>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
 - <https://github.com/MaizeShark/mcu2-desktop/blob/HEAD/mcu2-patchkit/src/qtcar-service.sh>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
+- <https://github.com/MaizeShark/mcu2-desktop/blob/HEAD/notes/session20-2026-11-30.md>: [04-options-compared.md](docs/04-options-compared.md)
 - <https://github.com/MaizeShark/mcu2-desktop/blob/HEAD/notes/session6-2026-09-24.md>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
+- <https://github.com/alex-aprm/tesla-model3-dsp-install>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://github.com/djcurr/Tesla-MCU-Reverse-Engineering>: [04-options-compared.md](docs/04-options-compared.md)
 - <https://github.com/doitaljosh/sigmastudio-a2b-tesla-model3>: [01-research-report.md](docs/01-research-report.md), [05-amplifier-electronics.md](research/05-amplifier-electronics.md), [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://github.com/doitaljosh/tesla-model3-premium-amp-re>: [01-research-report.md](docs/01-research-report.md), [02-build-plan.md](docs/02-build-plan.md), [03-tweeter-guide.md](docs/03-tweeter-guide.md), [04-electrical.md](research/04-electrical.md), [05-amplifier-electronics.md](research/05-amplifier-electronics.md)
-- <https://github.com/doitaljosh/tesla-model3-premium-amp-re/blob/experimental/datasheets/tda7803a.pdf>: [02-build-plan.md](docs/02-build-plan.md), [04-electrical.md](research/04-electrical.md)
+- <https://github.com/doitaljosh/tesla-model3-premium-amp-re/blob/experimental/datasheets/tda7803a.pdf>: [02-build-plan.md](docs/02-build-plan.md), [04-options-compared.md](docs/04-options-compared.md), [04-electrical.md](research/04-electrical.md)
 - <https://github.com/jamusyt-web/Tesla>: [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://github.com/joshwardell/model3dbc>: [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://github.com/joshwardell/model3dbc/blob/master/Model3CAN.dbc>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
+- <https://github.com/opencartools/ESP32-DualCAN>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
 - <https://github.com/talas9/tesla-can-signal-db/blob/HEAD/docs/allmodels/2026.26.6.5/veh/gtw/gtw_carconfig.md>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
 - <https://github.com/talas9/tesla-can-signal-db/blob/HEAD/docs/model3/2025.20.8/eth/uis/uis_log.md>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
 - <https://github.com/talas9/tesla_can_signals>: [08-retrofit-options.md](research/08-retrofit-options.md)
@@ -311,6 +315,7 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 - <https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-B1021D27-F10C-490E-B5DE-FC92351E561D.html>: [02-build-plan.md](docs/02-build-plan.md), [03-tweeter-guide.md](docs/03-tweeter-guide.md)
 - <https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-E11A35CC-1803-41C5-87F0-D7868FA3E51F.html>: [02-build-plan.md](docs/02-build-plan.md), [03-tweeter-guide.md](docs/03-tweeter-guide.md)
 - <https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-E1DDEA4B-6FBC-438D-997F-B3BD26910740.html>: [03-tweeter-guide.md](docs/03-tweeter-guide.md)
+- <https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-E5795EEA-33F3-4FE4-B99B-EBD01BFE46E5.html>: [04-options-compared.md](docs/04-options-compared.md)
 - <https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-F372D367-AB8B-406C-9CCE-00C7545B7802.html>: [03-tweeter-guide.md](docs/03-tweeter-guide.md)
 - <https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-F966829B-F227-486B-9AE8-55F4F733BE58.html>: [03-tweeter-guide.md](docs/03-tweeter-guide.md)
 - <https://service.tesla.com/docs/Model3/ServiceManual/en-us/index.json>: [02-tesla-service-docs.md](research/02-tesla-service-docs.md)
@@ -337,7 +342,7 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 - <https://www.st.com/resource/en/data_brief/fda4100lv.pdf>: [04-electrical.md](research/04-electrical.md)
 - <https://www.st.com/resource/en/data_brief/fda801.pdf>: [04-electrical.md](research/04-electrical.md)
 - <https://www.st.com/resource/en/data_brief/fda802.pdf>: [04-electrical.md](research/04-electrical.md)
-- <https://www.st.com/resource/en/data_brief/tda7802.pdf>: [04-electrical.md](research/04-electrical.md)
+- <https://www.st.com/resource/en/data_brief/tda7802.pdf>: [04-options-compared.md](docs/04-options-compared.md), [04-electrical.md](research/04-electrical.md)
 
 ## team-bhp.com
 
@@ -361,6 +366,7 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 
 ## teslamotorsclub.com
 
+- <https://teslamotorsclub.com/tmc/threads/2020-m3p-aftermarket-sub-amp-causing-errors.356322/>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
 - <https://teslamotorsclub.com/tmc/threads/2022-rwd-speaker-activation-harness-modification.309837/>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
 - <https://teslamotorsclub.com/tmc/threads/audio-wiring-diagram-with-wire-colors.330464/>: [01-research-report.md](docs/01-research-report.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
 - <https://teslamotorsclub.com/tmc/threads/details-specs-on-pup-audio-system.125872/>: [04-electrical.md](research/04-electrical.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
@@ -387,7 +393,9 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 - <https://teslamotorsclub.com/tmc/threads/model-3-subwoofer-install.142368/>: [04-electrical.md](research/04-electrical.md)
 - <https://teslamotorsclub.com/tmc/threads/model-3-subwoofer-install.142368/page-15>: [04-electrical.md](research/04-electrical.md)
 - <https://teslamotorsclub.com/tmc/threads/model-3-tweeters.309494/>: [01-research-report.md](docs/01-research-report.md), [05-amplifier-electronics.md](research/05-amplifier-electronics.md)
-- <https://teslamotorsclub.com/tmc/threads/my-model-3-audio-sq-build-log-helix-audiofrog-hat.218999/>: [04-electrical.md](research/04-electrical.md)
+- <https://teslamotorsclub.com/tmc/threads/my-model-3-audio-sq-build-log-helix-audiofrog-hat.218999/>: [04-electrical.md](research/04-electrical.md), [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://teslamotorsclub.com/tmc/threads/my-model-3-audio-sq-build-log-helix-audiofrog-hat.218999/page-2>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://teslamotorsclub.com/tmc/threads/my-model-3-audio-sq-build-log-helix-audiofrog-hat.218999/page-4>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
 - <https://teslamotorsclub.com/tmc/threads/new-hansshow-sr-diy-audio-upgrade-for-partial-premium-interior-activate-all-speakers.263206>: [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://teslamotorsclub.com/tmc/threads/new-teslaoffer-sr-speaker-activation-wiring.214804/page-5>: [06-audiotype-config.md](research/06-audiotype-config.md), [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://teslamotorsclub.com/tmc/threads/new-teslaoffer-sr-speaker-activation-wiring.214804/page-6>: [01-research-report.md](docs/01-research-report.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
@@ -463,19 +471,33 @@ Copyrighted documents (Tesla service manual and schematics, manufacturer manuals
 ## tff-forum.de
 
 - <https://tff-forum.de/t/carhifi-store-buende-premium-soundsystem-upgrade-perfekt-im-tesla-model-y-und-model-3-installiert/318092>: [08-retrofit-options.md](research/08-retrofit-options.md)
+- <https://tff-forum.de/t/diy-projekt-der-sr-bekommt-einen-subwoofer/307640/39>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
 - <https://tff-forum.de/t/erweiterung-des-soundsystems-sr/28389>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md), [08-retrofit-options.md](research/08-retrofit-options.md)
 - <https://tff-forum.de/t/erweiterung-des-soundsystems-sr/28389?page=5>: [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
 - <https://tff-forum.de/t/fragen-zu-soundsystem-beim-m3/148339>: [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
 - <https://tff-forum.de/t/original-subwoofer-premium-sound-nachruesten/98867>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md)
 - <https://tff-forum.de/t/sound-upgrade-m3-sr-2021/111221>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
 - <https://tff-forum.de/t/soundsystem-sr-upgrade/78194>: [01-research-report.md](docs/01-research-report.md), [06-audiotype-config.md](research/06-audiotype-config.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md), [08-retrofit-options.md](research/08-retrofit-options.md)
+- <https://tff-forum.de/t/soundsystem-sr-upgrade/78194/1366>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://tff-forum.de/t/soundsystem-sr-upgrade/78194/1726>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://tff-forum.de/t/soundsystem-sr-upgrade/78194/1898>: [02-build-plan.md](docs/02-build-plan.md)
+- <https://tff-forum.de/t/soundsystem-sr-upgrade/78194/1905>: [02-build-plan.md](docs/02-build-plan.md), [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://tff-forum.de/t/soundsystem-sr-upgrade/78194/763>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://tff-forum.de/t/soundsystem-sr-upgrade/78194/764>: [02-build-plan.md](docs/02-build-plan.md), [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
 - <https://tff-forum.de/t/soundsystem-sr-upgrade/78194?page=32>: [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
 - <https://tff-forum.de/t/soundsystem-sr-upgrade/78194?page=49>: [01-research-report.md](docs/01-research-report.md), [07-speakers-and-harness.md](research/07-speakers-and-harness.md)
 - <https://tff-forum.de/t/speaker-city-plug-play-soundsysteme-fuer-tesla/168526>: [08-retrofit-options.md](research/08-retrofit-options.md)
+- <https://tff-forum.de/t/speaker-city-plug-play-soundsysteme-fuer-tesla/168526/43>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://tff-forum.de/t/speaker-city-plug-play-soundsysteme-fuer-tesla/168526/44>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
+- <https://tff-forum.de/t/speaker-city-plug-play-soundsysteme-fuer-tesla/168526/48>: [10-forums-and-build-logs.md](research/10-forums-and-build-logs.md)
 
 ## tffdiscourseupload.s3.dualstack.eu-central-1.amazonaws.com
 
 - <https://tffdiscourseupload.s3.dualstack.eu-central-1.amazonaws.com/original/3X/a/5/a5288da8df86f1184427e88bebb6fa7512b183dc.pdf>: [01-research-report.md](docs/01-research-report.md), [08-retrofit-options.md](research/08-retrofit-options.md)
+
+## ti.com
+
+- <https://www.ti.com/lit/gpn/tas6424e-q1>: [04-options-compared.md](docs/04-options-compared.md)
 
 ## torque-alliance.com
 

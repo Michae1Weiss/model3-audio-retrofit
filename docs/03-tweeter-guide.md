@@ -4,9 +4,11 @@
 >
 > **Do not start until the low-voltage system is proven to be off (below 1 V, step B).** That check happens next to high-voltage components. If you are not trained for it, have a workshop with high-voltage qualification do that part.
 
-Car: Model 3 SR+ (Shanghai, AMD Ryzen, built from 2021-11-12, left-hand drive, Li-ion 16 V low-voltage battery, base audio). Written 2026-12-09, corrected 2026-12-30 (see [CHANGELOG](../CHANGELOG.md)).
+> **On hold since 2026-12-30: do not connect the left tweeter.** Three owners report that it already plays warning sounds in base cars, probably from the left body controller, on the same wires (X936 cavities 4 and 18). Connecting a second source could disturb a safety warning or damage an output. First measure what the body controller does ([options compared, section 5](04-options-compared.md#5-the-left-tweeter-is-probably-not-silent)). The [build plan](02-build-plan.md) now starts with the amplifier instead.
 
-This is the small first stage of the [build plan](02-build-plan.md). It connects only the two tweeters in the mirror triangles, directly to the car computer. Amplifier and subwoofer come later, if bass is still missing. Everything installed here can stay in place.
+Car: Model 3 SR+ (Shanghai, AMD Ryzen, built in April 2022, left-hand drive, Li-ion 16 V low-voltage battery, base audio). Written 2026-12-09, corrected 2026-12-30 (see [CHANGELOG](../CHANGELOG.md)).
+
+This was planned as the small first stage of the [build plan](02-build-plan.md); it is now a possible later step. It connects only the two tweeters in the mirror triangles, directly to the car computer. Amplifier and subwoofer come later, if bass is still missing. Everything installed here can stay in place.
 
 Pins, wire colours and cross-sections are from Tesla's connector list for this build phase ([prog-187](https://service.tesla.com/docs/Model3/ElectricalReference/prog-187/interactive/json/connector_reference_export.json)). The load calculation is in [`calculations/tweeter_on_mcu.py`](../calculations/tweeter_on_mcu.py).
 
@@ -28,6 +30,10 @@ The **crossover** is one capacitor and one resistor in series. The **capacitor**
 
 The factory wires are tapped with **Posi-Taps**, screw-on connectors whose needle pierces the insulation from the side. The wire is not cut. After removal, a pinhole remains.
 
+> **Under review:** the owner wants a fully reversible installation. An option without piercing factory wires is described in [note 09](../research/09-car-measurements.md). It is not confirmed yet. Do not order parts before that is settled.
+>
+> **Measured on 2026-12-30:** the dash channels do carry treble, so the tweeters will receive a signal.
+
 ---
 
 ## 2. Risk assessment
@@ -35,9 +41,9 @@ The factory wires are tapped with **Posi-Taps**, screw-on connectors whose needl
 | Question | Answer | Basis |
 |---|---|---|
 | Will the car detect a fault? | Probably not. Amplifier chips of this family can check the speaker with DC (1.3 to 30 Ω counts as normal). The capacitor blocks DC, so such a check sees the same speaker as today. The chip in the Ryzen computer is not publicly documented | TDA7803A datasheet, "Lop Normal load det. 1.3 … 30 Ω" ([doitaljosh](https://github.com/doitaljosh/tesla-model3-premium-amp-re)); used as a proxy |
-| Will the car computer be overloaded? | In the model the channel stays at about 3.7 Ω for bass and midrange and falls to 2.4 to 2.7 Ω only around 10 kHz and above. Tesla's own centre channel is built the same way (midrange plus tweeter behind a capacitor) and comes out at 2.0 to 2.3 Ω in the same model, for assumed capacitor values of 4.7 to 10 µF | own calculation; centre speaker: "with a capacitor filtering lower frequencies out of the tweeter" ([Llado, part 9](https://www.travisllado.com/2019/05/tesla-model-3-stereo-part-9-summary-and.html)) |
-| Will the tweeter survive? | Rated 25 W. Worst case, a continuous 10 kHz tone with the channel fully driven and clipping: 12 to 16 W. With music at normal volume below 1 W (estimate) | own calculation; rating from [TeslaTap](https://teslatap.com/articles/audio-systems-for-the-model-3/) |
-| Will the resistor survive? | Rated 10 W; 6 to 7 W in the same worst case | own calculation |
+| Will the car computer be overloaded? | In the model the channel stays at about 3.7 Ω for bass and midrange and falls to 2.4 to 2.7 Ω only around 10 kHz and above. Tesla's own centre channel is built the same way (midrange plus tweeter behind a capacitor) and comes out at 2.0 to 2.3 Ω in the same model, for assumed capacitor values of 4.7 to 10 µF. Over 20,000 random speaker variations the lowest load is typically 2.5 Ω and in the worst 1 % about 1.9 Ω or less ([script](../calculations/tweeter_monte_carlo.py)) | own calculation; centre speaker: "with a capacitor filtering lower frequencies out of the tweeter" ([Llado, part 9](https://www.travisllado.com/2019/05/tesla-model-3-stereo-part-9-summary-and.html)) |
+| Will the tweeter survive? | Rated 25 W. Worst case, a continuous 10 kHz tone with the channel fully driven and clipping: 12 to 17 W. With music at normal volume below 1 W (estimate) | own calculation; rating from [TeslaTap](https://teslatap.com/articles/audio-systems-for-the-model-3/) |
+| Will the resistor survive? | Rated 10 W; 6 to 8 W in the same worst case | own calculation |
 | Is it the right channel? | EVOffer connects the tweeters to the dash channels for exactly this build phase, apparently without a crossover. One owner measured much more distortion above 1 kHz with such a harness | [EVOffer variant C](https://evoffer.gitbook.io/evoffer-installation-guide/model-3/speaker-activation-wire-variant-c) ("connecting the front dash speakers parallel with the tweeter"); TMC measurement (search extract only) |
 | Software updates | After update 2023.26, owners with a Hansshow kit reported muffled sound; a Tesla service centre fixed one case by removing the kit. Cars without a kit were affected too, so the cause is not proven | [TeslaNorth, 2023-08-28](https://teslanorth.com/2023/08/28/tesla-model-3-rwd-muffled-audio-fix-hansshow/) |
 | Warranty | The pinholes are a modification of the factory harness. In the case above Tesla did not cover the repair. Remove the taps before a service visit for audio or electrical faults (section 8) | TeslaNorth, as above |

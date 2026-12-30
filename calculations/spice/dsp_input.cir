@@ -1,0 +1,19 @@
+* dsp_input: UP 10DSP MK2 high-level input, 9 ohm worst case, in place of a speaker
+Vin in 0 dc 0 ac 1 sin(0 13.27 500)
+Bp ap 0 V = 7.2 + min(max(V(in)/2,-6.63),6.63)
+Bm m 0 V = 7.2 - min(max(V(in)/2,-6.63),6.63)
+Vs ap p 0
+Ra p m 9
+.control
+ac dec 400 200 20k
+let zm = mag((v(p)-v(m))/i(Vs))
+meas ac zmin MIN zm from=200 to=20000
+tran 2u 30m 20m 2u
+let psup = 14.4*abs(i(Vs))
+let pl = (v(p)-v(m))*i(Vs)
+let ia = abs(i(Vs))
+meas tran Psupply AVG psup
+meas tran Pload AVG pl
+meas tran Ipk MAX ia
+.endc
+.end

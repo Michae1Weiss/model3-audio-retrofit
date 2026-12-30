@@ -1,0 +1,32 @@
+* self_shelf
+Vin in 0 dc 0 ac 1 sin(0 13.27 500)
+Bp ap 0 V = 7.2 + min(max(V(in)/2,-6.63),6.63)
+Bm m 0 V = 7.2 - min(max(V(in)/2,-6.63),6.63)
+Vs ap p 0
+Va p a0 0
+Ra a0 a1 2.6
+La a1 a2 0.0001
+Rpa a2 m 11.142857142857144
+Cpa a2 m 0.00038954007050463887
+Lpa a2 m 0.00537406301349257
+Rx p x 4.7
+Cx x y 100u
+Vb y b0 0
+Rb b0 b1 2.6
+Lb b1 b2 0.0001
+Rpb b2 m 11.142857142857144
+Cpb b2 m 0.00038954007050463887
+Lpb b2 m 0.00537406301349257
+.control
+ac dec 400 200 20k
+let zm = mag((v(p)-v(m))/i(Vs))
+meas ac zmin MIN zm from=200 to=20000
+tran 2u 30m 20m 2u
+let psup = 14.4*abs(i(Vs))
+let pl = (v(p)-v(m))*i(Vs)
+let ia = abs(i(Vs))
+meas tran Psupply AVG psup
+meas tran Pload AVG pl
+meas tran Ipk MAX ia
+.endc
+.end

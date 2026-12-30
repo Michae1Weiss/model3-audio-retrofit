@@ -55,7 +55,7 @@ The owner's report is **consistent with all vendor and forum evidence**. In 2021
 
 ### Inferences
 - The owner's "2 tweeters + 2 other round speakers in the A-pillar area" = **2× "Tweeter, Front Door" (mirror-triangle/sail applique) + 2× dash-corner "A-pillar" full-range/surround speakers**. **[Superseded: the second pair is Tesla's "Speaker Headliner Left/Right", mounted on the headliner, see 02-tesla-service-docs.md]** That is exactly the 4-speaker dormant set vendors target on 2021+ SR+.
-- With a build date ≥ 2021-11-12 (AMD Ryzen facelift with electric tailgate), the owner's car falls into EVOffer's **Variant C**. Verify the exact build date in the Tesla app or with a VIN decoder.
+- With a build date ≥ 2021-11-12 (AMD Ryzen facelift with electric tailgate), the owner's car falls into EVOffer's **Variant C**. Verify the exact build date in the Tesla app or with a VIN decoder. **[Update 2026-12-30: built in April 2022, see 09-car-measurements.md]**
 - The software-only theory is contradicted by the need for harnesses, by the unterminated wires reported from China, and by vendor parallel-wiring designs. **[Confirmed: missing wire segments and no free amplifier channel, see 01-sop7-schematics.md]** Confidence that these speakers cannot be enabled by an OTA is moderate-high (hearsay plus vendor evidence, no Tesla statement).
 - The vendor approach of wiring the dormant speakers in parallel to existing base-amp channels lowers the load impedance on those channels (a TMC critic notes "puts those speakers in series so lowering the impedance…", wording inconsistent). This matters for the upgrade decision. Source: [TMC: Model 3 SR+ Sound system upgrade](https://teslamotorsclub.com/tmc/threads/model-3-sr-sound-system-upgrade.222687/)
 

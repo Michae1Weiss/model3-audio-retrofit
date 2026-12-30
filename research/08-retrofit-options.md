@@ -111,7 +111,7 @@ Several German/EU brands sell SR-specific plug-and-play kits: Helix/Match (PP-TE
 
 ### Inferences
 - Technically these kits sit at speaker level after the head unit/base amp: Tesla volume, source switching, EQ and balance/fade keep working because the DSP follows the already-processed signal. This makes them "invisible" to the car. The only visible parts are the amp (usually under a seat or in the trunk) and any new speaker grilles. No CAN integration was found in any SR kit.
-- For a late-2021 Ryzen car, choosing the correct harness variant (Ryzen vs. Intel; pre-/post-02.2022) is the main compatibility risk. **[Confirmed: chipset is the deciding feature; the manufacturer's date range leaves a gap for 11/2021 to 02/2022, see 03-products.md]** Several vendors explicitly differentiate.
+- For a late-2021 Ryzen car, choosing the correct harness variant (Ryzen vs. Intel; pre-/post-02.2022) is the main compatibility risk. **[Confirmed: chipset is the deciding feature; the manufacturer's date range leaves a gap for 11/2021 to 02/2022, see 03-products.md]** Several vendors explicitly differentiate. **[Update 2026-12-30: built in April 2022, see 09-car-measurements.md]**
 - These kits move away from "OEM": the factory amp only provides the signal, and the aftermarket DSP does the amplification and tuning.
 
 ### Gaps

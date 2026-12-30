@@ -1,0 +1,36 @@
+* Tweeter crossover on a clipping bridged amplifier, 10 kHz. Run: ngspice -b tweeter_clipping.cir
+.param pi2=6.2831853
+Vin in 0 dc 0 ac 1 sin(0 26 10000)
+Bp ap 0 V = 7.2 + min(max(V(in)/2,-6.6),6.6)
+Bm am 0 V = 7.2 - min(max(V(in)/2,-6.6),6.6)
+Rop ap p 0.05
+Rom am m 0.05
+Rd1 p d1 2.6
+Ld1 d1 d2 0.05m
+Rdp d2 m 6.5
+Cdp d2 m 816u
+Ldp d2 m 3.83m
+Rs p t1 1.5
+Cx t1 t2 8.2u
+Rt t2 t3 3.3
+Lt t3 t4 0.03m
+Rtp t4 m 6.6
+Ctp t4 m 37u
+Ltp t4 m 0.405m
+.control
+ac dec 200 50 20k
+let zmag = mag((v(p)-v(m))/((v(ap)-v(p))/0.05))
+meas ac zmin MIN zmag from=2000 to=20000
+meas ac z200 FIND zmag AT=200
+tran 1u 24m 4m 1u
+let ptw = ((v(t2)-v(t3))^2)/3.3
+let prs = ((v(p)-v(t1))^2)/1.5
+let iamp = (v(ap)-v(p))/0.05
+let vcx = v(t1)-v(t2)
+meas tran Ptweeter AVG ptw
+meas tran Presistor AVG prs
+meas tran Ipk MAX iamp
+meas tran Vcap_dc AVG vcx
+meas tran Vcap_pk MAX vcx
+.endc
+.end

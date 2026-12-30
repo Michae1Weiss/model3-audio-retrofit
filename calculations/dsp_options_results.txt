@@ -1,0 +1,22 @@
+VERSION A (DSP on dash and tweeters, door woofers stay on the car): level at the overlap, dB
+DSP delay (ms)      0.0    0.5    1.0    1.5    2.0    3.0    4.0
+  150 Hz            0.0   -0.2   -1.0   -2.4   -4.6  -16.1  -10.2
+  200 Hz            0.0   -0.4   -1.8   -4.6  -10.2  -10.2   -1.8
+  300 Hz            0.0   -1.0   -4.6  -16.1  -10.2   -0.4   -1.8
+  400 Hz            0.0   -1.8  -10.2  -10.2   -1.8   -1.8  -10.2
+delay that costs 1 dB at 200 Hz: 0.75 ms
+delay that costs 1 dB at 400 Hz: 0.37 ms
+Version B sends all seven speakers through the same DSP, so its delay cancels out.
+
+LEFT TWEETER: load on the body controller's output while a warning sounds, |Z| in ohm
+                                                500   1000   2000   4000  Hz
+tweeter alone, as today                        3.92   7.29   5.46   3.53
+with 8.2 uF + 1.5 ohm to the dash channel      4.05   7.97   3.91   2.47
+with a second amplifier output directly        0.05   0.05   0.05   0.05
+Assumes the body controller drives the tweeter itself; three owners' reports and the wiring suggest it, no measurement exists.
+
+UP 10DSP MK2 minimum DC resistance on channels A to H: 3.0 ohm
+'3 ohm' midrange     assumed DC 2.3 to 3.0 ohm, below the minimum: 100.0%
+4 ohm tweeter        assumed DC 2.9 to 3.8 ohm, below the minimum:  11.4%
+4 ohm headliner      assumed DC 2.9 to 3.8 ohm, below the minimum:  11.0%
+4 ohm door woofer    assumed DC 3.0 to 3.8 ohm, below the minimum:   0.0%

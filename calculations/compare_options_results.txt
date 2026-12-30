@@ -1,0 +1,53 @@
+clip level 13.3 V peak; current shown by the datasheet at 2 ohm, 1 % THD: 6.1 A peak
+
+LOAD, 20,000 random speaker sets (ohm)
+option                                              DC typ  DC 1% P(DC<1.3) P(DC<0.7)  |Z| typ  |Z| 1% P(|Z|<2)
+Dash, factory                                         2.65   2.31      0.0%      0.0%     2.68    2.33     0.0%
+Dash + tweeter + headliner, direct (kit)              1.02   0.92    100.0%      0.0%     1.14    1.00   100.0%
+Dash + tweeter 8.2uF 1.5R (self-made)                 2.65   2.31      0.0%      0.0%     2.46    2.00     1.0%
+Dash + tweeter 8.2uF 1.5R + headliner 22uF 5.6R       2.65   2.31      0.0%      0.0%     2.08    1.66    35.7%
+Rear door, factory                                    2.65   2.31      0.0%      0.0%     2.67    2.33     0.0%
+Rear door + shelf, direct (kit)                       1.32   1.17     40.2%      0.0%     1.34    1.19   100.0%
+Rear door + shelf 100uF 2.2R                          2.65   2.31      0.0%      0.0%     1.78    1.58    99.3%
+Rear door + shelf 100uF 4.7R                          2.65   2.31      0.0%      0.0%     1.99    1.78    51.7%
+Kit, if the tweeter has a built-in 4.7uF              1.47   1.31      0.4%      0.0%     1.49    1.30   100.0%
+Kit, if tweeter and headliner both have 4.7uF         2.65   2.31      0.0%      0.0%     1.69    1.24    87.1%
+DSP amplifier input instead of a speaker             21.07   9.24      0.0%      0.0%    21.07    9.24     0.0%
+
+HEAT AND POWER PER CHANNEL, loud music, 12 dB crest factor, 3.3 V rms before clipping
+Dash, factory                                      chip heat   8.8 W (1.00x)  peak  4.5 A  mid 2.60 W
+Dash + tweeter + headliner, direct (kit)           chip heat  20.5 W (2.32x)  peak 10.7 A  mid 2.60 W  tweeter 2.17 W  headliner 2.26 W
+Dash + tweeter 8.2uF 1.5R (self-made)              chip heat   9.4 W (1.07x)  peak  5.2 A  mid 2.60 W  tweeter 0.55 W
+Dash + tweeter 8.2uF 1.5R + headliner 22uF 5.6R    chip heat  11.6 W (1.31x)  peak  6.3 A  mid 2.60 W  tweeter 0.55 W  headliner 0.31 W
+Rear door, factory                                 chip heat   8.8 W (1.00x)  peak  4.5 A  mid 2.60 W
+Rear door + shelf, direct (kit)                    chip heat  17.6 W (2.00x)  peak  9.0 A  mid 2.60 W  shelf 2.60 W
+Rear door + shelf 100uF 2.2R                       chip heat  13.3 W (1.51x)  peak  6.9 A  mid 2.60 W  shelf 0.80 W
+Rear door + shelf 100uF 4.7R                       chip heat  11.9 W (1.35x)  peak  6.1 A  mid 2.60 W  shelf 0.41 W
+Kit, if the tweeter has a built-in 4.7uF           chip heat  15.7 W (1.77x)  peak  8.8 A  mid 2.60 W  tweeter 0.74 W  headliner 2.26 W
+Kit, if tweeter and headliner both have 4.7uF      chip heat  11.4 W (1.29x)  peak  6.3 A  mid 2.60 W  tweeter 0.74 W  headliner 0.76 W
+DSP amplifier input instead of a speaker           chip heat   3.0 W (0.34x)  peak  1.5 A  input 1.23 W
+
+HEAT AND POWER PER CHANNEL, heavy clipping, 6 dB crest factor, 6.6 V rms before clipping
+Dash, factory                                      chip heat  12.6 W (1.00x)  peak  6.3 A  mid 9.47 W
+Dash + tweeter + headliner, direct (kit)           chip heat  27.1 W (2.15x)  peak 12.4 A  mid 9.47 W  tweeter 7.97 W  headliner 8.26 W
+Dash + tweeter 8.2uF 1.5R (self-made)              chip heat  12.4 W (0.98x)  peak  6.8 A  mid 9.47 W  tweeter 2.03 W
+Dash + tweeter 8.2uF 1.5R + headliner 22uF 5.6R    chip heat  15.1 W (1.20x)  peak  8.3 A  mid 9.47 W  tweeter 2.03 W  headliner 1.13 W
+Rear door, factory                                 chip heat  12.6 W (1.00x)  peak  6.3 A  mid 9.47 W
+Rear door + shelf, direct (kit)                    chip heat  25.2 W (2.00x)  peak 12.7 A  mid 9.47 W  shelf 9.47 W
+Rear door + shelf 100uF 2.2R                       chip heat  18.8 W (1.49x)  peak  9.4 A  mid 9.47 W  shelf 2.94 W
+Rear door + shelf 100uF 4.7R                       chip heat  16.7 W (1.32x)  peak  8.5 A  mid 9.47 W  shelf 1.50 W
+Kit, if the tweeter has a built-in 4.7uF           chip heat  20.6 W (1.63x)  peak 11.2 A  mid 9.47 W  tweeter 2.73 W  headliner 8.26 W
+Kit, if tweeter and headliner both have 4.7uF      chip heat  15.0 W (1.19x)  peak  8.8 A  mid 9.47 W  tweeter 2.73 W  headliner 2.82 W
+DSP amplifier input instead of a speaker           chip heat   3.8 W (0.30x)  peak  1.5 A  input 4.52 W
+
+TIMING: extra delay a speaker needs to match Tesla's tuning when it hangs on another channel
+tweeter    on dash     : plays 0.70 ms too early = 24 cm of path
+headliner  on dash     : plays 2.40 ms too early = 82 cm of path
+shelf      on rear_door: plays 0.30 ms too early = 10 cm of path
+
+COMB FILTERING at the driver's ear, left channel, averaged over 25 random head positions (+-8 cm per path)
+dash alone                                           0.4-4 kHz ripple  0.0 dB, deepest    0.0 | 4-15 kHz ripple  0.0 dB | 8-16 kHz level  +0.0 dB
+kit: all direct, no delays                           0.4-4 kHz ripple  1.4 dB, deepest  -24.6 | 4-15 kHz ripple  3.7 dB | 8-16 kHz level +10.0 dB
+self-made: tweeter through crossover                 0.4-4 kHz ripple  0.7 dB, deepest   -7.9 | 4-15 kHz ripple  4.4 dB | 8-16 kHz level  +5.3 dB
+self-made: tweeter + headliner through crossovers    0.4-4 kHz ripple  1.6 dB, deepest  -30.5 | 4-15 kHz ripple  4.0 dB | 8-16 kHz level  +6.8 dB
+separate DSP channel: tweeter with Tesla's delay     0.4-4 kHz ripple  0.4 dB, deepest   -3.9 | 4-15 kHz ripple  2.6 dB | 8-16 kHz level  +5.3 dB

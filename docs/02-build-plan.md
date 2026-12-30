@@ -1,4 +1,4 @@
-# Build plan: better sound for a Model 3 SR+ (Shanghai, Ryzen, built from 2021-11-12)
+# Build plan: better sound for a Model 3 SR+ (Shanghai, Ryzen, built in April 2022)
 
 > **Status: desk research, never carried out on a car.** Nobody has built or tested this plan.
 >
@@ -6,7 +6,9 @@
 
 Written 2026-12-09, corrected 2026-12-30 (see [CHANGELOG](../CHANGELOG.md)). This plan builds on the [research report](01-research-report.md). Part numbers, connector pins and torques come from Tesla's service documents and the manufacturers' manuals, linked in place. Estimates are marked "estimated". Prices are as of 2026-12-09.
 
-**Recommended order:** start with the [tweeters only](03-tweeter-guide.md), listen for a few weeks, and buy the full set only if bass is missing.
+**Recommended order (changed 2026-12-30):** amplifier with the plug-in harness first, on the seven speakers that play today. Tweeters or subwoofer only later, if something is still missing. Reasons: [options compared](04-options-compared.md).
+
+> **Tweeter steps on hold.** The left tweeter probably already plays warning sounds from the left body controller ([options compared, section 5](04-options-compared.md#5-the-left-tweeter-is-probably-not-silent)). Skip everything marked "stage 2" until this is measured.
 
 ---
 
@@ -14,17 +16,17 @@ Written 2026-12-09, corrected 2026-12-30 (see [CHANGELOG](../CHANGELOG.md)). Thi
 
 | Question | Decision |
 |---|---|
-| What goes into the car? | One amplifier with a built-in sound processor (DSP), the **MATCH UP 10DSP MK2**; a **Steg MT9 subwoofer**; the plug-in harness **MATCH PP-TES 1.7B Ryzen** |
-| Where to buy? | As the complete set **"Tesla Model 3 SR soundPLUS"** from CarHifi-Store Bünde, option **chipset: AMD**, EUR 1,649. It contains the amplifier with a basic Tesla setup, harness, subwoofer and door damping |
+| What goes into the car? | One amplifier with a built-in sound processor (DSP), the **MATCH UP 10DSP MK2** (or a used first version, section 4.1), and the plug-in harness **MATCH PP-TES 1.7B Ryzen**. Optional: a **Steg MT9 subwoofer** |
+| Where to buy? | Without subwoofer: amplifier and harness separately (EUR 1,049 + 129). With subwoofer: as the complete set **"Tesla Model 3 SR soundPLUS"** from CarHifi-Store Bünde, option **chipset: AMD**, EUR 1,649. It contains the amplifier with a basic Tesla setup, harness, subwoofer and door damping |
 | Amplifier location | passenger footwell, on the side wall of the centre console |
 | Subwoofer location | right side of the boot, where the Long Range subwoofer sits, hidden behind the trim |
 | Power source | 12 V output of the DC/DC converter under the rear seat, through a 50 A fuse and a 10 mm² cable |
 | The 7 speakers that play today | stay in place; each gets its own amplifier channel with roughly three times the power |
-| The 2 tweeters in the mirror triangles | **are connected** through a small crossover made of a capacitor and a resistor (stage 2) |
+| The 2 tweeters in the mirror triangles | **on hold** until the left one is measured; the crossover in section 4.4 is the design from before that finding |
 | The 2 round speakers at the top of the A-pillar | **stay off**, see section 4.5 |
 | Parcel shelf | **not retrofitted**, see section 4.6 |
 | Pedestrian warning speaker | stays untouched on the car computer (legally required) |
-| Total cost | about EUR 1,900 to 2,000 including small parts and tools |
+| Total cost | without subwoofer about EUR 1,270 including small parts, without tools and soft start (about EUR 500 plus shipping with a used UP 10DSP at EUR 265); with subwoofer set about EUR 1,900 to 2,000 including tools |
 | Time (estimated) | stage 1: a full day; stage 2: one to two hours on top; tuning: one hour; door damping later: three to four hours |
 
 **What to expect:** bass down to about 30 Hz, more headroom before distortion, clearer treble from the tweeters, and a sound stage set up for the driver's seat.
@@ -103,6 +105,22 @@ Many subwoofer solutions tap only the rear speakers. According to owner reports,
 - It switches on when music arrives and goes to power save after 60 s of silence. No switch-on wire is needed (manual pp. 27 and 35).
 - It has a compatibility mode for this type of output stage ("ADEP.3 SB compatibility mode", on by default; manual p. 35).
 
+**The first version (UP 10DSP, M111003, also called MK1) works too and is much cheaper used.** One was offered for EUR 265 in December 2026.
+
+| | UP 10DSP (MK1) | UP 10DSP MK2 |
+|---|---|---|
+| Harness PP-TES 1.7B Ryzen | [listed as compatible](https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b-ryzen) | listed as compatible |
+| Power, channels A to H | [8 × 65 W at 4 Ω](https://www.audiotec-fischer.de/en/match/amplifiers/up-10dsp) | [8 × 65 W at 4 Ω](https://www.audiotec-fischer.de/en/match/amplifiers/up-10dsp-mk2) |
+| Inputs | 9 to 33 Ω, ADEP.3, 4 to 16 V | the same |
+| Supply voltage | 10.5 to 18 V | 10.5 to 18 V |
+| Lowest speaker impedance, A to H | product page 3 Ω, [printed manual](https://www.audiotec-fischer.de/media/pdf/1c/1e/ef/BA_UP-10DSP_148x210mm_20-07-2021_Web.pdf) 4 Ω | 3 Ω, at least 3.0 Ω DC |
+| [DSP PC-Tool 6](https://www.audiotec-fischer.de/en/tools/dsp-pc-tool/download-6) | supported | supported |
+| USB | mini-USB | USB-C |
+
+- The contradiction about the speaker impedance is the only disadvantage found. According to the manual, the amplifier's protection switches on below the limit.
+- Do not buy the "24V Edition" (M111005) by mistake: it is made for trucks and buses.
+- A used amplifier often comes with a harness for another car. The Tesla harness (EUR 129) is still needed.
+
 ### 4.2 Harness: MATCH PP-TES 1.7B Ryzen
 
 **The fit for this car is plausible but not confirmed.** Settle it before spending EUR 1,649.
@@ -110,10 +128,12 @@ Many subwoofer solutions tap only the rear speakers. According to owner reports,
 In favour:
 - Audiotec Fischer lists it for Ryzen cars with the standard sound system ([AF](https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b-ryzen)), and Bünde sells it as the AMD option.
 - Tesla's schematic prog-187 covers Shanghai cars from 2021-11-12 to 2023-08-31 and shows the same two audio connectors on the car computer for the whole period: **X171** (white, Sumitomo 6098-6203, 16-way) and **X175** (black, Hirose GT25-16DS-HU, 16-way) ([connector list](https://service.tesla.com/docs/Model3/ElectricalReference/prog-187/interactive/json/connector_reference_export.json)).
+- Audiotec Fischer gives "MY 3/2022 to 9/2023". This car was built in April 2022 and is inside that range.
+- An owner reports a finished installation with this harness in an SR+ built in January 2022 ([TFF](https://tff-forum.de/t/soundsystem-sr-upgrade/78194/1905)).
 
 Against, or open:
-- Audiotec Fischer gives "MY 3/2022 to 9/2023". This car was built in 11/2021; by date alone, the manufacturer's database would assign it the Intel harness.
-- The description lists only **one** 16-pin Tesla plug and jack. The seven music channels are spread over **two** connectors. The product photo shows two pairs, but the same photo file is used for the Highland harness, so it proves nothing.
+- The description lists only **one** 16-pin Tesla plug and jack, while the seven music channels are spread over **two** connectors. The [product photo](https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b-ryzen) shows **two pairs with 16 positions each**, of different sizes, which matches the car. The [Intel version](https://www.audiotec-fischer.de/en/match/adaptors-harnesses/pp-tes-1-7b) shows only one pair, so the text was probably copied from there. Remaining doubt: the same photo is used for the Highland harness, and both pairs are white while X175 in the car is black.
+- X175 also carries CAN, radio, microphone (A2B) and pedestrian warning wires. The harness must pass all 14 used positions through. The photo does not show this.
 
 Step 0 checks the car's connectors. When the set arrives, compare its plugs with that photo **before** installing or opening anything that would prevent a return.
 
@@ -130,7 +150,7 @@ Step 0 checks the car's connectors. When the set arrives, compare its plugs with
 | Low end | resonance 30 Hz according to the dealer [masori.de](https://masori.de/en/products/steg-mt9-tesla-subwoofer) (search extract only) | measured in a Long Range: "basically nothing at all below 30 Hz", hump at 40 to 60 Hz ([Llado, part 2](https://www.travisllado.com/2019/01/tesla-model-3-stereo-part-2-audio.html)) |
 | Effort | included in the set, with a matching basic setup | used part (about EUR 150 to 250) plus trim plus the connector problem |
 
-### 4.4 Tweeters (mirror triangle): yes, through a crossover on the dash channel
+### 4.4 Tweeters (mirror triangle): through a crossover on the dash channel (on hold)
 
 The set has only one free channel (H), and the harness does not bring it out. Connecting the tweeters directly in parallel does not work:
 
@@ -171,6 +191,8 @@ The wires to both tweeters are very likely present: EVOffer connects to them for
 - A cable from the low-voltage battery at the front would have to pass through the bulkhead, and Tesla names no free grommet.
 - The connection is a threaded stud. According to Tesla: always a new nut (Tesla 1523698-00-A), **9 Nm**, 13 mm 12-point deep socket ([Tesla, Ancillary Bay Cover](https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-017968F4-03ED-4FA3-A27B-9757E74CD897.html)).
 - **Safety limit:** the stud itself carries only low voltage, but it sits directly on the housing of the high-voltage battery. Only the cap over the 12 V connection is removed. Never the high-voltage cap, never anything orange, and no drilling under the rear seat.
+
+**Soft start.** Two owners run this type of amplifier without one and see no errors; the closest build log needed one ([note 10](../research/10-forums-and-build-logs.md)). The bench test decides. Design in section 5.5.
 
 ### 4.8 Ground: ground bolt in the passenger footwell
 
@@ -247,6 +269,27 @@ Formula: delay = (largest distance − distance) / 343 m/s. Measure the distance
 
 Enter the measured distances in the DSP PC-Tool. If the Bünde setup already contains delays, compare them with your measurements.
 
+### 5.5 Soft start (only if the bench test or the car shows it is needed)
+
+According to the build log, the car switches the 12 V output off when it sleeps. At every wake-up the empty capacitors in the amplifier then draw a surge that the car can take for a fault. A resistor limits the surge; a relay bypasses it once the capacitors are full.
+
+![Power surge with and without a soft start](img/soft_start.png)
+
+```
+12 V stud ─ main fuse 50 A ─┬─ fuse 3 A slow ─ thermal cutoff ─ resistor 1 Ω, 100 W ─┬─ amplifier +
+                            └─ relay (closes 0.5 s after the 12 V socket turns on) ──┘
+```
+
+| Part | Value | Reason |
+|---|---|---|
+| Resistor | **1 Ω, 100 W**, aluminium housing on a metal plate | surge about 15 A instead of up to about 500 A in the model. The build log uses the same value without errors. Larger values cause a second, bigger surge if the relay closes while the amplifier is already awake: 31 A at 2.2 Ω, 67 A at 4.7 Ω |
+| Relay | DC type, at least 80 A, low voltage drop | carries the full amplifier current |
+| Delay | 0.5 s after the 12 V socket circuit (X930) turns on | capacitors are 99 % full after 0.05 s (10 mF) to 0.1 s (22 mF) |
+| Fuse in the resistor branch | 3 A slow, melting value (I²t) at least 13 A²s | five times the calculated pulse of 2.6 A²s. If the amplifier shorts, the resistor would otherwise heat with 240 W |
+| Thermal cutoff | about 100 °C, on the resistor | second protection if the relay does not close |
+
+Not known: the capacitance of the amplifier (assumed 10 mF) and the surge the car accepts. Without a resistor the model gives an upper limit because its supply never sags. Script: [`soft_start.py`](../calculations/soft_start.py), [results](../calculations/soft_start_results.txt); an ngspice circuit agrees within about 1 %.
+
 ---
 
 ## 6. Shopping list
@@ -256,7 +299,7 @@ Enter the measured distances in the DSP PC-Tool. If the Bünde setup already con
 | 1 | **Tesla Model 3 SR soundPLUS**, option **chipset: AMD** (UP 10DSP MK2 with vehicle setup, PP-TES 1.7B Ryzen, Steg MT9, door damping) | CarHifi-Store Bünde, CHS15031 | EUR 1,649 |
 | 2 | Power cable 10 mm²: red 3 m, black 1 m | car audio trade | about EUR 25 |
 | 3 | MIDI (or Mini-ANL) fuse holder + 50 A fuse + 1 spare | car audio trade | about EUR 15 |
-| 4 | Ring terminals 10 mm²: 1 × M8 (DC/DC stud), 1 × M6 (ground); 10 mm² ferrules for the amplifier plug | car audio trade | about EUR 8 |
+| 4 | Ring terminals 10 mm²: 1 × M8 (DC/DC stud), 1 × M6 (ground) | car audio trade | about EUR 8 |
 | 5 | Heat-shrink tubing, 10 mm corrugated conduit (2 m), fabric tape, cable ties | hardware store | about EUR 15 |
 | 6 | New nut for the DC/DC stud: Tesla 1523698-00-A | Tesla part | about EUR 2 |
 | 7 | New bolt for the footwell ground point: same length and thread as the old one, grade 8.8 | bolt supplier | about EUR 1 |
@@ -319,8 +362,8 @@ Tesla often describes only the left side; on the right, work mirror-inverted.
 1. Order Bünde soundPLUS with **chipset AMD** and the small parts from section 6.
 2. Install the DSP PC-Tool on the laptop **before** connecting the amplifier for the first time (manual p. 28).
 3. Check the contents: amplifier, T-harness with Tesla connectors (**there must be two pairs, matching X171 and X175 on your photo; otherwise return the set**) and three Molex plugs, 5 m subwoofer cable, subwoofer, damping material.
-4. Plus cable: crimp the M8 ring terminal to one end. Insert the fuse holder after at most 25 cm, **without a fuse**. Ferrule on the other end for the amplifier's power plug.
-5. Ground cable: M6 ring terminal on one end, ferrule on the other.
+4. Plus cable: crimp the M8 ring terminal to one end. Insert the fuse holder after at most 25 cm, **without a fuse**. The other end goes into the amplifier's power plug **without a ferrule**: the manufacturer advises against one there, and 10 mm² with a ferrule did not fit ([TFF](https://tff-forum.de/t/soundsystem-sr-upgrade/78194/1898)).
+5. Ground cable: M6 ring terminal on one end, bare wire on the other.
 6. Stage 2: build the two crossover cables as in step A of the [tweeter guide](03-tweeter-guide.md).
 
 ### Step 2: switch the low-voltage system off, and prove it
@@ -381,7 +424,7 @@ No wire of this circuit may touch ground or another channel. The outputs of Tesl
 
 ### Step 10: restore the power
 
-1. First reconnect boot light, footwell light and emergency speaker.
+1. First reconnect boot light, footwell light and emergency speaker. Without the emergency speaker the car reports an eCall error ([TFF](https://tff-forum.de/t/soundsystem-sr-upgrade/78194/764)).
 2. Then follow step G1 of the [tweeter guide](03-tweeter-guide.md) in that order (high voltage controller harness, foam cover, seat cushion, first responder loop, battery connector last).
 3. Wake the car and check the screen for warnings. If a warning about reduced vehicle power appears, pull the fuse and read section 13.
 
@@ -409,7 +452,7 @@ No wire of this circuit may touch ground or another channel. The outputs of Tesl
 ### Step 13: final check
 
 1. **Pedestrian warning:** drive at walking pace on private ground with a second person standing safely to the side, who must hear the sound. If not, check X175 and the T-harness at once.
-2. No warning on the screen, also after a test drive.
+2. No warning on the screen, also after a test drive and after several sleep and wake cycles. Check that warning sounds and the eCall system work, and make a test call: does the other person hear an echo?
 3. Raise the volume slowly: no scratching, the amplifier LED reports no protection.
 4. **Standby current:** lock the car and walk away. After about 15 to 30 minutes, when the car sleeps, the amplifier LED must be off. With Sentry Mode on, the car stays awake.
 5. Rattles? Tie the cables down again.
@@ -459,7 +502,7 @@ The car is then back to factory function; the taped pinholes remain. Keep the bo
 | Tools, if not available | about EUR 130 to 230 |
 | **Total** | **about EUR 1,900 to 2,000** |
 
-Not included: workshop cost for the high-voltage-area steps, which has not been researched. For comparison, Bünde installs the set for an additional EUR 549, without the tweeter stage. Bought separately (UP 10DSP MK2 at ars24 EUR 1,049, PP-TES 1.7B Ryzen EUR 129, Steg MT9 EUR 480) it costs EUR 1,658, without vehicle setup and damping.
+Not included: workshop cost for the high-voltage-area steps, which has not been researched. For comparison, Bünde installs the set for an additional EUR 549, without the tweeter stage. Bought separately (UP 10DSP MK2 at ars24 EUR 1,049, PP-TES 1.7B Ryzen EUR 129, Steg MT9 EUR 480) it costs EUR 1,658, without vehicle setup and damping. Stage 1 without subwoofer: EUR 1,049 + 129 + about 90 for small parts, about EUR 1,270. With a used UP 10DSP at EUR 265: about EUR 500 plus shipping.
 
 ---
 
@@ -467,13 +510,15 @@ Not included: workshop cost for the high-voltage-area steps, which has not been 
 
 | Point | Why it is open | What to do |
 |---|---|---|
-| Harness fit for 11/2021 | manufacturer states 3/2022 and describes only one connector pair, while the car has two (section 4.2) | step 0 before ordering, plug comparison on delivery, return the set if it does not match |
+| Harness fit | build date and photo fit; not confirmed: housing shapes, and whether all 14 used positions of X175 are passed through (section 4.2) | step 0 before ordering, plug comparison on delivery, return the set if it does not match |
+| Lowest allowed resistance | the MK2 manual requires at least 3.0 Ω DC on channels A to H (p. 38), the MK1 manual even 4 Ω; "3 Ω" speakers usually measure 2.3 to 3.0 Ω | ask Audiotec Fischer to confirm the harness with the factory speakers before ordering |
+| Echo in phone calls | the DSP adds a delay that is not published; one forum member raised the question | test call in step 13 |
 | Harness pinout | not published | step 12.3 finds it out |
 | Amplifier chip in the Ryzen computer | no teardown found | ADEP.3 is built for Tesla outputs; step 13 would reveal faults |
 | Room on the DC/DC stud for a second ring terminal | Tesla describes only its own cable; AF and Bünde use this point | if the thread is too short, stop (step 9.4). The alternative, a cable from the front battery through the bulkhead, is not planned out |
 | Outside diameter of the tapped wires | Tesla does not publish it; PTA2022 needs 1.65 to 1.85 mm | seating test, step E3 of the tweeter guide |
 | Exact data of the Tesla speakers | not published | crossover calculated with a margin (section 5.2) |
-| Warning after connecting | one retrofitter saw a power warning when switching on large amplifiers ([Llado, part 5](https://www.travisllado.com/2019/03/tesla-model-3-stereo-part-5-power.html)); the UP 10DSP is much smaller | pull the fuse, note the message |
+| Warning after connecting | reports contradict each other, also for this amplifier ([note 10](../research/10-forums-and-build-logs.md)) | pull the fuse, note the message, add the soft start (section 5.5) |
 | Locked dealer setup | not documented | leave as is; the tweeters work anyway |
 | Tesla warranty | third-party work on the electrical system | remove before workshop visits for electrical faults (section 11) |
 

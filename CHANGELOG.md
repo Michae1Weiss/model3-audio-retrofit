@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-12-30, simulations, forums and build logs
+
+**Decisions**
+- Order changed: DSP amplifier on the seven playing speakers first, tweeters or subwoofer later. Replaces "tweeters first" of 2026-12-09.
+- Tweeter guide on hold: the left tweeter probably already plays warning sounds from the left body controller ([note 10](research/10-forums-and-build-logs.md)).
+- A DSP for only the dash and tweeters is rejected: its own delay would open a hole where dash and doors overlap.
+
+**Corrections**
+- EVOffer verdict: "outside the specified range" was too strict as a general statement. One chip used in Intel cars is specified down to 1 Ω in one package, and the tweeters may contain a capacitor. The kit is still not recommended.
+- The build plan had no soft start for the amplifier. Added a design with 1 Ω, relay, fuse and thermal cutoff.
+- Harness fit: the manufacturer's photo shows two 16-way pairs, as in the car. The "one pair" in the text was probably copied from the Intel version.
+- The first version of the amplifier (UP 10DSP, MK1) is an equal and much cheaper choice when bought used; comparison in section 4.1 of the build plan.
+- Added the amplifier's 3.0 Ω DC minimum as an open point: "3 Ω" speakers usually measure less.
+
+**Added**
+- Six [figures](docs/img/) and the scripts behind them; calculations for soft start, DSP delay and the left tweeter.
+
+## 2026-12-30, measurements on the car
+
+- Build date corrected from "11/2021" to April 2022 (certificate of conformity). The Ryzen harness is listed for this date.
+- Treble confirmed at both dash speakers; Service Mode shows the configuration BaseWithPremium200 and eight healthy channels ([note 09](research/09-car-measurements.md)).
+- Worst-case power corrected to 17 W (tweeter) and 8 W (resistor) after a circuit simulation with a clipping amplifier.
+- Added a comparison of all ways to drive the silent speakers, based on Tesla's own sound layout and the amplifier datasheet ([docs/04](docs/04-options-compared.md)).
+- New requirement: the installation must be fully reversible. An option without Posi-Taps is under review.
+
 ## 2026-12-30
 
 **Safety corrections in the build plan and tweeter guide**

@@ -1,0 +1,23 @@
+15.5 V, 20 mohm, 2 uH. Relay closes after 0.5 s.
+first peak: supply appears. second peak: relay closes, amplifier asleep / already awake (0.5 A).
+
+ R (ohm)  C (mF)  first (A)  2nd asleep  2nd awake  charged 99 %  fuse I2t
+    none     2.2        332                                          13.21
+    none    10.0        499                                          60.06
+    none    22.0        579                                         132.14
+     1.0     2.2       15.1         0.0       10.3         10 ms      0.26
+     1.0    10.0       15.2         0.0       14.5         47 ms      1.18
+     1.0    22.0       15.2         0.0       16.4        103 ms      2.59
+     2.2     2.2        7.0         0.0       22.1         22 ms      0.12
+     2.2    10.0        7.0         0.0       31.4        102 ms      0.54
+     2.2    22.0        7.0         0.0       35.5        225 ms      1.19
+     4.7     2.2        3.3         0.0       46.6         48 ms      0.06
+     4.7    10.0        3.3         0.0       66.6        217 ms      0.25
+     4.7    22.0        3.3         4.0       77.9        478 ms      0.56
+
+FAULTS: heat in the resistor (W)
+ R (ohm)  amplifier shorted  worst load, relay stuck open  at 3 A (fuse holds)
+     1.0                240                            60                    9
+     2.2                109                            27                   20
+     4.7                 51                            13                   42
+worst load = half the voltage across the resistor, the most a constant-power amplifier can draw through it
